@@ -4,6 +4,10 @@ export default defineConfig({
   title: 'Homelab Orchestrator',
   description: 'Infrastructure orchestration platform for self-hosted environments',
 
+  // Repository files that are not documentation pages (audit/ and CLAUDE.md
+  // stay local and untracked; never render them into the site).
+  srcExclude: ['README.md', 'CLAUDE.md', 'audit/**'],
+
   locales: {
     root: {
       label: 'English',
